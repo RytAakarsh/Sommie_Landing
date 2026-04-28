@@ -1,0 +1,28 @@
+# Permite que todos os rastreadores acessem o site
+User-agent: *
+Allow: /
+
+# Bloqueia bots de treinamento de IA (substitui Content-Signal não-padrão)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://sommie.io/sitemap.xml

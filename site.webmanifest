@@ -1,0 +1,57 @@
+{
+  "name": "Sommie",
+  "short_name": "Sommie",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7f498b",
+  "description": "Sommie — Seu sommelier virtual com inteligência artificial. Descubra o vinho perfeito para cada ocasião.",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "/images/screenshot-home.webp",
+      "type": "image/webp",
+      "sizes": "1280x720",
+      "label": "Página inicial do Sommie"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://api.sommie.io/download"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://api.sommie.io/download"
+    }
+  ],
+  "prefer_related_applications": false
+}

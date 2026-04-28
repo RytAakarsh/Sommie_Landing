@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sommie Privacy Policy and Terms of Use — Updated April 2026. Includes AI data processing, voice input, and photo/OCR features." />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy & Terms of Use | Sommie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ── Reset & Base ─────────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --green:   #39FF14;
+      --purple:  #7C3AED;
+      --purple2: #8B5CF6;
+      --bg:      #FFFFFF;
+      --bg2:     #F8F8F8;
+      --bg3:     #F0F0F0;
+      --card:    #FAFAFA;
+      --border:  #E5E5E5;
+      --text:    #1A1A1A;
+      --muted:   #666666;
+      --white:   #FFFFFF;
+      --red:     #EF4444;
+      --orange:  #F97316;
+      --yellow:  #FBBF24;
+    }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+    a { color: var(--green); text-decoration: none; transition: opacity .2s; }
+    a:hover { opacity: .75; }
+    ::selection { background: var(--purple); color: #fff; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #FAFAFA; }
+    ::-webkit-scrollbar-thumb { background: var(--purple); border-radius: 3px; }
+
+    /* ── Header ──────────────────────────────────────────────────────────── */
+    header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .logo {
+      display: flex; align-items: center; gap: .6rem;
+      font-size: 1.4rem; font-weight: 800; color: #000000;
+    }
+    .logo span { color: var(--green); }
+    .logo-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
+    .lang-switch {
+      display: flex; gap: .5rem;
+    }
+    .lang-btn {
+      padding: .35rem .9rem; border-radius: 20px; font-size: .8rem; font-weight: 600;
+      border: 1px solid var(--border); color: var(--muted); cursor: pointer;
+      transition: all .2s; background: transparent;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      border-color: var(--green); color: var(--green); background: rgba(57,255,20,.08);
+    }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: .4rem;
+    }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: all .3s; }
+
+    /* ── Layout ──────────────────────────────────────────────────────────── */
+    .layout { display: flex; min-height: calc(100vh - 64px); }
+
+    /* ── Sidebar ─────────────────────────────────────────────────────────── */
+    .sidebar {
+      width: 270px; flex-shrink: 0;
+      position: sticky; top: 64px; height: calc(100vh - 64px);
+      overflow-y: auto; padding: 2rem 1.2rem;
+      border-right: 1px solid var(--border);
+      background: #FAFAFA;
+    }
+    .sidebar-title {
+      font-size: .7rem; font-weight: 700; letter-spacing: .1em;
+      color: var(--muted); text-transform: uppercase; margin-bottom: 1rem;
+    }
+    .sidebar nav { display: flex; flex-direction: column; gap: .2rem; }
+    .sidebar nav a {
+      display: block; padding: .5rem .75rem; border-radius: 8px;
+      font-size: .83rem; color: var(--muted); font-weight: 500;
+      transition: all .2s; border-left: 2px solid transparent;
+    }
+    .sidebar nav a:hover, .sidebar nav a.active {
+      color: var(--green); background: rgba(57,255,20,.06);
+      border-left-color: var(--green);
+    }
+    .sidebar nav .section-label {
+      font-size: .7rem; font-weight: 700; letter-spacing: .08em;
+      color: var(--purple); text-transform: uppercase;
+      padding: .8rem .75rem .3rem; cursor: default;
+    }
+    .sidebar nav a.new-badge::after {
+      content: 'NEW'; font-size: .6rem; font-weight: 700;
+      background: var(--orange); color: #fff;
+      padding: .1rem .35rem; border-radius: 4px; margin-left: .4rem;
+      vertical-align: middle;
+    }
+
+    /* ── Main Content ────────────────────────────────────────────────────── */
+    .main { flex: 1; padding: 3rem 4rem; max-width: 900px; }
+
+    /* ── Hero ────────────────────────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, rgba(139,92,246,.15) 0%, rgba(57,255,20,.08) 100%);
+      border: 1px solid var(--border); border-radius: 16px;
+      padding: 2.5rem; margin-bottom: 3rem;
+    }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: .4rem;
+      background: rgba(57,255,20,.1); border: 1px solid rgba(57,255,20,.3);
+      color: var(--green); font-size: .75rem; font-weight: 700;
+      padding: .3rem .8rem; border-radius: 20px; margin-bottom: 1rem;
+      letter-spacing: .05em; text-transform: uppercase;
+    }
+    .hero h1 { font-size: 2rem; font-weight: 800; color: #000000; margin-bottom: .5rem; }
+    .hero h1 span { color: var(--green); }
+    .hero-meta { font-size: .85rem; color: var(--muted); margin-bottom: 1.5rem; }
+    .hero-meta strong { color: var(--text); }
+    .badges { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: .35rem;
+      padding: .35rem .85rem; border-radius: 20px; font-size: .75rem; font-weight: 600;
+      border: 1px solid;
+    }
+    .badge-green  { color: var(--green);  border-color: rgba(57,255,20,.4);  background: rgba(57,255,20,.07); }
+    .badge-purple { color: #7C3AED;       border-color: rgba(124,58,237,.4); background: rgba(124,58,237,.07); }
+    .badge-blue   { color: #3B82F6;       border-color: rgba(59,130,246,.4);  background: rgba(96,165,250,.07); }
+    .badge-orange { color: var(--orange); border-color: rgba(249,115,22,.4);  background: rgba(249,115,22,.07); }
+
+    /* ── Sections ────────────────────────────────────────────────────────── */
+    .section { margin-bottom: 3.5rem; scroll-margin-top: 80px; }
+    .section-header {
+      display: flex; align-items: center; gap: .75rem;
+      margin-bottom: 1.5rem; padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .icon-green  { background: rgba(57,255,20,.12);  }
+    .icon-purple { background: rgba(124,58,237,.08); }
+    .icon-blue   { background: rgba(59,130,246,.12); }
+    .icon-orange { background: rgba(249,115,22,.12); }
+    .icon-red    { background: rgba(239,68,68,.12);  }
+    .section-header h2 {
+      font-size: 1.25rem; font-weight: 700; color: #000000;
+    }
+    .section-header .new-tag {
+      font-size: .65rem; font-weight: 700; letter-spacing: .06em;
+      background: var(--orange); color: #fff;
+      padding: .2rem .5rem; border-radius: 5px;
+    }
+    p { margin-bottom: 1rem; color: var(--text); font-size: .95rem; }
+    h3 { font-size: 1rem; font-weight: 700; color: #000000; margin: 1.5rem 0 .6rem; }
+
+    /* ── Tables ──────────────────────────────────────────────────────────── */
+    .table-wrap { overflow-x: auto; margin: 1.2rem 0; border-radius: 10px; border: 1px solid var(--border); }
+    table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+    thead tr { background: rgba(124,58,237,.1); }
+    thead th {
+      padding: .75rem 1rem; text-align: left; font-weight: 700;
+      color: #7C3AED; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+    }
+    tbody tr { border-bottom: 1px solid var(--border); transition: background .15s; }
+    tbody tr:last-child { border-bottom: none; }
+    tbody tr:hover { background: rgba(255,255,255,.03); }
+    tbody td { padding: .7rem 1rem; vertical-align: top; }
+    .td-label { font-weight: 600; color: #000000; white-space: nowrap; }
+    .tag-yes   { color: #4ADE80; font-weight: 700; }
+    .tag-no    { color: var(--red); font-weight: 700; }
+    .tag-new   { display: inline-block; font-size: .65rem; font-weight: 700; background: var(--orange); color: #fff; padding: .1rem .4rem; border-radius: 4px; margin-left: .3rem; vertical-align: middle; }
+    .tag-critical { display: inline-block; font-size: .65rem; font-weight: 700; background: var(--red); color: #fff; padding: .1rem .4rem; border-radius: 4px; margin-left: .3rem; vertical-align: middle; }
+
+    /* ── Callout Boxes ───────────────────────────────────────────────────── */
+    .callout {
+      border-radius: 10px; padding: 1.1rem 1.3rem; margin: 1.2rem 0;
+      display: flex; gap: .8rem; align-items: flex-start;
+      font-size: .88rem; line-height: 1.6;
+    }
+    .callout-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: .05rem; }
+    .callout-critical { background: rgba(239,68,68,.08);  border: 1px solid rgba(239,68,68,.3);  }
+    .callout-info     { background: rgba(59,130,246,.08); border: 1px solid rgba(96,165,250,.3); }
+    .callout-success  { background: rgba(74,222,128,.08); border: 1px solid rgba(74,222,128,.3); }
+    .callout-warning  { background: rgba(251,191,36,.08); border: 1px solid rgba(251,191,36,.3); }
+    .callout-new      { background: rgba(249,115,22,.08); border: 1px solid rgba(249,115,22,.3); }
+    .callout-critical .callout-text { color: #FCA5A5; }
+    .callout-info     .callout-text { color: #3B82F6; }
+    .callout-success  .callout-text { color: #86EFAC; }
+    .callout-warning  .callout-text { color: #FDE68A; }
+    .callout-new      .callout-text { color: #FDBA74; }
+    .callout strong { color: #000000; }
+
+    /* ── Flow Diagram ────────────────────────────────────────────────────── */
+    .flow {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.5rem; margin: 1.2rem 0;
+    }
+    .flow-title { font-size: .78rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 1rem; }
+    .flow-row { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin-bottom: .8rem; }
+    .flow-label { font-size: .75rem; font-weight: 700; color: var(--muted); width: 50px; flex-shrink: 0; }
+    .flow-step {
+      display: flex; align-items: center; justify-content: center;
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: 8px; padding: .4rem .7rem;
+      font-size: .78rem; font-weight: 600; color: var(--text);
+      text-align: center; min-width: 100px;
+    }
+    .flow-step.highlight { border-color: var(--purple); color: #7C3AED; background: rgba(139,92,246,.1); }
+    .flow-step.discard   { border-color: var(--red);    color: #FCA5A5;  background: rgba(239,68,68,.08); }
+    .flow-step.send      { border-color: var(--green);  color: var(--green); background: rgba(57,255,20,.07); }
+    .flow-step.ai        { border-color: #3B82F6;       color: #3B82F6;  background: rgba(59,130,246,.08); }
+    .flow-arrow { color: var(--muted); font-size: .9rem; flex-shrink: 0; }
+    .flow-note {
+      margin-top: .8rem; padding: .7rem 1rem;
+      background: rgba(239,68,68,.07); border: 1px solid rgba(239,68,68,.2);
+      border-radius: 8px; font-size: .8rem; color: #FCA5A5; font-weight: 600;
+    }
+
+    /* ── Rights Cards ────────────────────────────────────────────────────── */
+    .rights-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; margin: 1rem 0; }
+    .right-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1rem;
+    }
+    .right-card h4 { font-size: .85rem; font-weight: 700; color: #000000; margin-bottom: .3rem; }
+    .right-card p  { font-size: .8rem; color: var(--muted); margin: 0; }
+
+    /* ── Consent Paths ───────────────────────────────────────────────────── */
+    .consent-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .8rem; margin: 1rem 0; }
+    .consent-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 10px; padding: 1rem 1.2rem;
+      display: flex; flex-direction: column; gap: .4rem;
+    }
+    .consent-card .consent-icon { font-size: 1.3rem; }
+    .consent-card h4 { font-size: .88rem; font-weight: 700; color: #000000; }
+    .consent-card .path {
+      font-size: .75rem; color: var(--green); font-family: monospace;
+      background: rgba(57,255,20,.07); border: 1px solid rgba(57,255,20,.2);
+      border-radius: 5px; padding: .25rem .5rem;
+    }
+    .consent-card p { font-size: .78rem; color: var(--muted); margin: 0; }
+
+    /* ── Provider Card ───────────────────────────────────────────────────── */
+    .provider-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.3rem 1.5rem; margin: 1.2rem 0;
+    }
+    .provider-header { display: flex; align-items: center; gap: .8rem; margin-bottom: .8rem; }
+    .provider-logo { font-size: 1.5rem; }
+    .provider-name { font-weight: 700; color: #000000; font-size: 1rem; }
+    .provider-sub  { font-size: .8rem; color: var(--muted); }
+    .provider-certs { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
+    .cert-badge {
+      font-size: .72rem; font-weight: 700; padding: .2rem .6rem; border-radius: 5px;
+      background: rgba(124,58,237,.08); border: 1px solid rgba(139,92,246,.3); color: #7C3AED;
+    }
+
+    /* ── Privacy Label Preview ───────────────────────────────────────────── */
+    .label-preview {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden; margin: 1.2rem 0;
+    }
+    .label-preview-header {
+      background: rgba(124,58,237,.08); padding: .7rem 1.2rem;
+      font-size: .78rem; font-weight: 700; color: #7C3AED;
+      text-transform: uppercase; letter-spacing: .07em;
+    }
+    .label-section { padding: .8rem 1.2rem; border-bottom: 1px solid var(--border); }
+    .label-section:last-child { border-bottom: none; }
+    .label-section-title {
+      font-size: .72rem; font-weight: 700; color: var(--muted);
+      text-transform: uppercase; letter-spacing: .07em; margin-bottom: .6rem;
+    }
+    .label-items { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .label-item {
+      font-size: .78rem; font-weight: 600; padding: .25rem .65rem; border-radius: 6px;
+      background: var(--bg3); border: 1px solid var(--border); color: var(--text);
+    }
+    .label-item.new { border-color: var(--orange); color: var(--orange); background: rgba(249,115,22,.07); }
+    .label-item.no-track { border-color: #4ADE80; color: #4ADE80; background: rgba(74,222,128,.07); }
+
+    /* ── Contact Box ─────────────────────────────────────────────────────── */
+    .contact-box {
+      background: linear-gradient(135deg, rgba(139,92,246,.12), rgba(57,255,20,.06));
+      border: 1px solid var(--border); border-radius: 12px;
+      padding: 1.5rem; margin-top: 1rem;
+    }
+    .contact-box h3 { color: #000000; margin-top: 0; }
+    .contact-row { display: flex; gap: .5rem; align-items: center; margin-bottom: .4rem; font-size: .9rem; }
+    .contact-label { color: var(--muted); min-width: 60px; font-size: .82rem; }
+
+    /* ── Divider ─────────────────────────────────────────────────────────── */
+    .divider { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+
+    /* ── Footer ──────────────────────────────────────────────────────────── */
+    footer {
+      border-top: 1px solid var(--border); padding: 2rem 4rem;
+      display: flex; flex-wrap: wrap; gap: 1rem;
+      justify-content: space-between; align-items: center;
+      font-size: .82rem; color: var(--muted);
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--green); }
+
+    /* ── Mobile ──────────────────────────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .sidebar { display: none; }
+      .sidebar.open { display: block; position: fixed; top: 64px; left: 0; width: 270px; height: calc(100vh - 64px); z-index: 99; }
+      .main { padding: 2rem 1.5rem; }
+      .hamburger { display: flex; }
+      footer { padding: 1.5rem; }
+    }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.5rem; }
+      .main { padding: 1.5rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Header ──────────────────────────────────────────────────────────────── -->
+<header>
+  <a href="https://sommie.io" class="logo">
+    <div class="logo-dot"></div>
+    Sommie<span>.</span>
+  </a>
+  <div style="display:flex;align-items:center;gap:1rem;">
+    <div class="lang-switch">
+      <a href="https://sommie.io/Politica-de-Privacidade/" class="lang-btn">PT</a>
+      <a href="https://sommie.io/Politica-de-privacidade-US/" class="lang-btn active">EN</a>
+      <a href="https://sommie.io/Politique-de-Confidentialite/" class="lang-btn">FR</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleSidebar()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ── Layout ──────────────────────────────────────────────────────────────── -->
+<div class="layout">
+
+  <!-- ── Sidebar ──────────────────────────────────────────────────────────── -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-title">Contents</div>
+    <nav id="toc">
+      <span class="section-label">Terms of Use</span>
+      <a href="#acceptance">1. Acceptance</a>
+      <a href="#about">2. About the App</a>
+      <a href="#registration">3. Registration</a>
+      <a href="#responsibilities">4. User Responsibilities</a>
+      <a href="#ip">5. Intellectual Property</a>
+      <a href="#updates-terms">6. Updates</a>
+
+      <span class="section-label">Privacy Policy</span>
+      <a href="#data-collection">1. Data Collection</a>
+      <a href="#data-use">2. Use of Data</a>
+      <a href="#ai-service">3. Third-Party AI Service</a>
+      <a href="#voice-data" class="new-badge">3A. Voice Data</a>
+      <a href="#photo-data" class="new-badge">3B. Photo & Image Data</a>
+      <a href="#privacy-labels" class="new-badge">3C. Privacy Labels</a>
+      <a href="#sharing">4. Data Sharing</a>
+      <a href="#user-rights">5. User Rights</a>
+      <a href="#security">6. Security</a>
+      <a href="#retention">7. Data Retention</a>
+      <a href="#cookies">8. Cookies</a>
+      <a href="#minors">9. Minors</a>
+      <a href="#consent">10. AI Consent</a>
+      <a href="#changes">11. Policy Changes</a>
+      <a href="#contact">12. Contact & DPO</a>
+    </nav>
+  </aside>
+
+  <!-- ── Main ─────────────────────────────────────────────────────────────── -->
+  <main class="main">
+
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-tag">&#9679; Legal Document</div>
+      <h1>Privacy Policy &amp; <span>Terms of Use</span></h1>
+      <p class="hero-meta">
+        <strong>Last updated:</strong> April 2026 &nbsp;|&nbsp;
+        <strong>Controller:</strong> iTrois Tecnologia e Inovação &nbsp;|&nbsp;
+        <strong>App:</strong> Sommie v1.0.73+
+      </p>
+      <div class="badges">
+        <span class="badge badge-green">&#10003; LGPD Compliant</span>
+        <span class="badge badge-blue">&#10003; GDPR Compliant</span>
+        <span class="badge badge-purple">&#10003; ISO 27001 (AWS Bedrock)</span>
+        <span class="badge badge-purple">&#10003; SOC 2 Type II (AWS Bedrock)</span>
+        <span class="badge badge-orange">&#9733; Voice &amp; Photo Processing — NEW</span>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════════════════════════════════ -->
+    <!-- PART 1: TERMS OF USE                                                -->
+    <!-- ════════════════════════════════════════════════════════════════════ -->
+    <hr class="divider" />
+    <h2 style="font-size:1.5rem;font-weight:800;color:var(--white);margin-bottom:2rem;letter-spacing:-.01em;">
+      Part I — Terms of Use
+    </h2>
+
+    <!-- 1. Acceptance -->
+    <section class="section" id="acceptance">
+      <div class="section-header">
+        <div class="section-icon icon-green">&#128196;</div>
+        <h2>1. Acceptance</h2>
+      </div>
+      <p>By downloading, installing, or using the Sommie app, you agree to be bound by these Terms of Use and our Privacy Policy. If you do not agree with any part of these terms, we recommend that you do not use the service. Continued use of the app constitutes acceptance of any updates to these terms.</p>
+    </section>
+
+    <!-- 2. About -->
+    <section class="section" id="about">
+      <div class="section-header">
+        <div class="section-icon icon-purple">&#127863;</div>
+        <h2>2. About the App</h2>
+      </div>
+      <p>Sommie is a virtual sommelier powered by artificial intelligence, offering personalized wine recommendations, intelligent food pairings, educational content about the wine world, and access to wine tourism experiences.</p>
+      <p>To provide these features, Sommie uses third-party artificial intelligence services, as described in detail in the Privacy Policy. The app also provides <strong>voice input</strong> and <strong>photo submission</strong> features to facilitate user interaction — these are described in full in Sections 3A and 3B of the Privacy Policy.</p>
+    </section>
+
+    <!-- 3. Registration -->
+    <section class="section" id="registration">
+      <div class="section-header">
+        <div class="section-icon icon-blue">&#128100;</div>
+        <h2>3. Registration and Access</h2>
+      </div>
+      <p>To use certain features of Sommie, you must create an account by providing accurate information, including your name, email address, date of birth, and consumption preferences. You are responsible for maintaining the confidentiality of your login credentials and for all activities that occur under your account.</p>
+    </section>
+
+    <!-- 4. Responsibilities -->
+    <section class="section" id="responsibilities">
+      <div class="section-header">
+        <div class="section-icon icon-orange">&#9878;</div>
+        <h2>4. User Responsibilities</h2>
+      </div>
+      <p>By using Sommie, you agree to use the app ethically and in accordance with all applicable laws and regulations, not to share offensive, false, defamatory, or illegal content, and to keep your login credentials confidential and secure.</p>
+      <p>When using the <strong>voice input</strong> and <strong>photo submission</strong> features, you declare that you hold all necessary rights over the content you submit and that such content does not infringe upon the rights of any third party. You also acknowledge that original audio recordings and images are processed locally and discarded immediately after conversion to text, as described in Sections 3A and 3B.</p>
+    </section>
+
+    <!-- 5. IP -->
+    <section class="section" id="ip">
+      <div class="section-header">
+        <div class="section-icon icon-purple">&#128274;</div>
+        <h2>5. Intellectual Property</h2>
+      </div>
+      <p>All content within Sommie — including but not limited to texts, images, logos, algorithms, AI models, and features — is the exclusive property of iTrois Tecnologia e Inovação. Reproduction, distribution, or modification of any content without prior written authorization is strictly prohibited.</p>
+    </section>
+
+    <!-- 6. Updates Terms -->
+    <section class="section" id="updates-terms">
+      <div class="section-header">
+        <div class="section-icon icon-green">&#128260;</div>
+        <h2>6. Updates to Terms</h2>
+      </div>
+      <p>iTrois reserves the right to update these Terms of Use and the app's features at any time. Material changes will be communicated via in-app notification or email with at least 15 days' advance notice. Continued use of the app after such notice constitutes acceptance of the updated terms.</p>
+    </section>
+
+    <!-- ════════════════════════════════════════════════════════════════════ -->
+    <!-- PART 2: PRIVACY POLICY                                              -->
+    <!-- ════════════════════════════════════════════════════════════════════ -->
+    <hr class="divider" />
+    <h2 style="font-size:1.5rem;font-weight:800;color:var(--white);margin-bottom:2rem;letter-spacing:-.01em;">
+      Part II — Privacy Policy
+    </h2>
+
+    <!-- 1. Data Collection -->
+    <section class="section" id="data-collection">
+      <div class="section-header">
+        <div class="section-icon icon-blue">&#128202;</div>
+        <h2>1. Data Collection</h2>
+      </div>
+      <p>We collect the following categories of data to provide, maintain, and improve Sommie's services. All data collection is based on a lawful basis under the LGPD (Law 13.709/2018) and GDPR, as indicated below.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Data Collected</th>
+              <th>Purpose</th>
+              <th>Legal Basis</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-label">Registration Data</td>
+              <td>Name, email address, date of birth, phone number</td>
+              <td>Account creation, authentication, communications</td>
+              <td>Contract performance</td>
+            </tr>
+            <tr>
+              <td class="td-label">Sensory Profile</td>
+              <td>Wine preferences, flavors, aromas, occasions</td>
+              <td>Personalize recommendations and food pairings</td>
+              <td>Consent / Contract</td>
+            </tr>
+            <tr>
+              <td class="td-label">Usage Data</td>
+              <td>Interaction history, searches, content accessed</td>
+              <td>Improve experience and personalize the service</td>
+              <td>Legitimate interest</td>
+            </tr>
+            <tr>
+              <td class="td-label">Location</td>
+              <td>Approximate location (optional)</td>
+              <td>Wine tourism suggestions (only with consent)</td>
+              <td>Consent</td>
+            </tr>
+            <tr>
+              <td class="td-label">Messages &amp; Queries</td>
+              <td>Text entered when interacting with the sommelier</td>
+              <td>Generate AI sommelier responses</td>
+              <td>Consent</td>
+            </tr>
+            <tr>
+              <td class="td-label">
+                Voice Data <span class="tag-new">NEW</span>
+              </td>
+              <td>Audio recordings captured by device microphone, with consent</td>
+              <td>Facilitate voice interaction; converted to text before any AI processing</td>
+              <td>Consent (Art. 7, I, LGPD)</td>
+            </tr>
+            <tr>
+              <td class="td-label">
+                Photos &amp; Images <span class="tag-new">NEW</span>
+              </td>
+              <td>Images from device camera or gallery, with consent</td>
+              <td>Reading wine labels and menus via OCR to generate text</td>
+              <td>Consent (Art. 7, I, LGPD)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 2. Use of Data -->
+    <section class="section" id="data-use">
+      <div class="section-header">
+        <div class="section-icon icon-purple">&#127919;</div>
+        <h2>2. Use of Data</h2>
+      </div>
+      <p>We use the collected data for the following purposes:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Purpose</th><th>Description</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="td-label">App Functionality</td><td>Authenticate users, enable features, ensure security and performance</td></tr>
+            <tr><td class="td-label">Product Personalization</td><td>Customize wine recommendations and food pairings based on the user's sensory profile</td></tr>
+            <tr><td class="td-label">AI Response Generation</td><td>Process queries and generate virtual sommelier responses via third-party AI service</td></tr>
+            <tr><td class="td-label">Voice-to-Text Conversion <span class="tag-new">NEW</span></td><td>Convert voice recordings to text locally to facilitate user interaction</td></tr>
+            <tr><td class="td-label">OCR Processing <span class="tag-new">NEW</span></td><td>Extract text from photos locally to facilitate reading of wine labels and menus</td></tr>
+            <tr><td class="td-label">Analytics</td><td>Evaluate user behavior to improve existing features and plan new ones</td></tr>
+            <tr><td class="td-label">Legal Compliance</td><td>Comply with applicable legal and regulatory obligations</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Data is never used for third-party advertising, marketing communications, or any purpose other than those listed above without explicit user consent.</p>
+    </section>
+
+    <!-- 3. AI Service -->
+    <section class="section" id="ai-service">
+      <div class="section-header">
+        <div class="section-icon icon-purple">&#129302;</div>
+        <h2>3. Use of Third-Party AI Service</h2>
+      </div>
+      <p>To provide the virtual sommelier features, personalized recommendations, and intelligent food pairings, Sommie uses the <strong>Claude Sonnet</strong> language model, developed by <strong>Anthropic, PBC</strong>, accessed through the <strong>Amazon Bedrock</strong> platform, operated by <strong>Amazon Web Services, Inc. (AWS)</strong>.</p>
+
+      <div class="provider-card">
+        <div class="provider-header">
+          <div class="provider-logo">&#9729;</div>
+          <div>
+            <div class="provider-name">Amazon Bedrock — Claude Sonnet (Anthropic)</div>
+            <div class="provider-sub">Third-party AI service provider</div>
+          </div>
+        </div>
+        <p style="font-size:.85rem;color:var(--muted);margin-bottom:.5rem;">Amazon Web Services confirms the following data protection guarantees for Amazon Bedrock:</p>
+        <div class="provider-certs">
+          <span class="cert-badge">Data not stored after processing</span>
+          <span class="cert-badge">Not shared with Anthropic</span>
+          <span class="cert-badge">Not used to train AI models</span>
+          <span class="cert-badge">ISO 27001</span>
+          <span class="cert-badge">SOC 2 Type II</span>
+          <span class="cert-badge">LGPD &amp; GDPR Compliant</span>
+        </div>
+      </div>
+
+      <h3>What data is sent to the AI service</h3>
+      <p>When you interact with the virtual sommelier, the following information may be transmitted to the AI model for processing:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Data Type</th><th>Transmitted to AI?</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="td-label">Typed messages &amp; questions</td><td class="tag-yes">&#10003; Yes</td><td>Direct text input from user</td></tr>
+            <tr><td class="td-label">Sensory profile &amp; preferences</td><td class="tag-yes">&#10003; Yes</td><td>Flavor, aroma, occasion context</td></tr>
+            <tr><td class="td-label">Query context</td><td class="tag-yes">&#10003; Yes</td><td>Dish type, occasion, price range</td></tr>
+            <tr><td class="td-label">Transcribed text from voice <span class="tag-new">NEW</span></td><td class="tag-yes">&#10003; Yes (text only)</td><td>After local speech-to-text conversion; original audio is discarded</td></tr>
+            <tr><td class="td-label">OCR-extracted text from photos <span class="tag-new">NEW</span></td><td class="tag-yes">&#10003; Yes (text only)</td><td>After local OCR processing; original image is discarded</td></tr>
+            <tr><td class="td-label">Original audio files</td><td class="tag-no">&#10007; Never</td><td>Discarded immediately after transcription</td></tr>
+            <tr><td class="td-label">Original photos/images</td><td class="tag-no">&#10007; Never</td><td>Discarded immediately after OCR</td></tr>
+            <tr><td class="td-label">Contact info (name, email, phone)</td><td class="tag-no">&#10007; Never</td><td>Not transmitted to AI</td></tr>
+            <tr><td class="td-label">Device identifiers</td><td class="tag-no">&#10007; Never</td><td>Not transmitted to AI</td></tr>
+            <tr><td class="td-label">Payment information</td><td class="tag-no">&#10007; Never</td><td>Not collected or transmitted</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout callout-critical">
+        <div class="callout-icon">&#9888;</div>
+        <div class="callout-text"><strong>Important:</strong> Original voice files (audio) and original photos/images are <strong>NEVER sent</strong> to the third-party AI service (AWS Bedrock / Claude Sonnet). Only the text resulting from transcription or OCR processing is shared, ensuring greater user privacy.</div>
+      </div>
+    </section>
+
+    <!-- 3A. Voice Data -->
+    <section class="section" id="voice-data">
+      <div class="section-header">
+        <div class="section-icon icon-orange">&#127908;</div>
+        <h2>3A. Voice Data Processing</h2>
+        <span class="new-tag">NEW</span>
+      </div>
+
+      <div class="callout callout-new">
+        <div class="callout-icon">&#9733;</div>
+        <div class="callout-text">This section is new and was added in April 2026 to describe how voice data is processed in Sommie.</div>
+      </div>
+
+      <h3>How it works</h3>
+      <p>When you use the voice input feature, audio is captured by your device's microphone and converted to text using automatic speech-to-text (STT) transcription technology. This conversion is performed <strong>locally on your device or on iTrois' own infrastructure</strong>, without sending the original audio to any third-party AI service.</p>
+
+      <div class="flow">
+        <div class="flow-title">Voice Processing Flow</div>
+        <div class="flow-row">
+          <div class="flow-label">VOICE</div>
+          <div class="flow-step">&#127908; Microphone<br/>captures audio</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step highlight">&#128260; Speech-to-Text<br/>(local / iTrois)</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step discard">&#128465; Original audio<br/>discarded</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step send">&#128196; Transcribed text<br/>(text only)</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step ai">&#129302; Claude Sonnet<br/>(AWS Bedrock)</div>
+        </div>
+        <div class="flow-note">&#9888; The original audio file is NEVER sent to the third-party AI service — only the transcribed text is transmitted.</div>
+      </div>
+
+      <h3>What happens to the original audio</h3>
+      <p>The original audio file is <strong>discarded immediately after transcription</strong> and is not stored on iTrois' servers, not shared with any third party, and not retained in any form. Only the transcribed text is retained for processing the sommelier's response.</p>
+
+      <h3>What is shared with the AI</h3>
+      <p>Only the text resulting from transcription — equivalent to what you would type manually — is sent to the third-party AI service (Claude Sonnet via AWS Bedrock) to generate the virtual sommelier's response.</p>
+
+      <h3>Legal basis (LGPD / GDPR)</h3>
+      <p>Voice data processing is carried out based on your <strong>express consent</strong> (Art. 7, I, LGPD / Art. 6(1)(a) GDPR), requested when the voice feature is activated for the first time. You may revoke this consent at any time:</p>
+      <div class="consent-grid">
+        <div class="consent-card">
+          <div class="consent-icon">&#127908;</div>
+          <h4>Revoke Voice Consent</h4>
+          <div class="path">Settings &gt; Privacy &gt; Voice Input</div>
+          <p>Revoking this consent disables the voice input feature. Other app features remain accessible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3B. Photo Data -->
+    <section class="section" id="photo-data">
+      <div class="section-header">
+        <div class="section-icon icon-orange">&#128247;</div>
+        <h2>3B. Photo &amp; Image Data Processing</h2>
+        <span class="new-tag">NEW</span>
+      </div>
+
+      <div class="callout callout-new">
+        <div class="callout-icon">&#9733;</div>
+        <div class="callout-text">This section is new and was added in April 2026 to describe how photo and image data is processed in Sommie.</div>
+      </div>
+
+      <h3>How it works</h3>
+      <p>When you submit a photo, the image is processed by <strong>Optical Character Recognition (OCR)</strong> technology, which extracts the textual content present in the image (such as wine label information, menu text, or product descriptions). This processing is performed <strong>locally on your device or on iTrois' own infrastructure</strong>, without sending the original image to any third-party AI service.</p>
+
+      <div class="flow">
+        <div class="flow-title">Photo Processing Flow</div>
+        <div class="flow-row">
+          <div class="flow-label">PHOTO</div>
+          <div class="flow-step">&#128247; Camera/Gallery<br/>captures image</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step highlight">&#128269; OCR Processing<br/>(local / iTrois)</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step discard">&#128465; Original image<br/>discarded</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step send">&#128196; Extracted text<br/>(text only)</div>
+          <div class="flow-arrow">&#8594;</div>
+          <div class="flow-step ai">&#129302; Claude Sonnet<br/>(AWS Bedrock)</div>
+        </div>
+        <div class="flow-note">&#9888; The original image file is NEVER sent to the third-party AI service — only the OCR-extracted text is transmitted.</div>
+      </div>
+
+      <h3>What happens to the original image</h3>
+      <p>The original photo is <strong>discarded immediately after OCR processing</strong> and is not stored on iTrois' servers, not shared with any third party, and not retained in any form. Only the extracted text is retained for processing the sommelier's response.</p>
+
+      <h3>What is shared with the AI</h3>
+      <p>Only the text extracted by OCR technology — equivalent to what you would type manually when transcribing the image content — is sent to the third-party AI service (Claude Sonnet via AWS Bedrock) to generate the virtual sommelier's response.</p>
+
+      <h3>Biometric and sensitive data</h3>
+      <div class="callout callout-success">
+        <div class="callout-icon">&#10003;</div>
+        <div class="callout-text">Sommie does <strong>not</strong> request or process photos of people, identity documents, or any images that may contain sensitive personal data. The photo submission feature is intended exclusively for reading <strong>product labels, wine menus, and packaging</strong>.</div>
+      </div>
+
+      <h3>Legal basis (LGPD / GDPR)</h3>
+      <p>Image processing is carried out based on your <strong>express consent</strong> (Art. 7, I, LGPD / Art. 6(1)(a) GDPR), requested when the photo submission feature is activated for the first time. You may revoke this consent at any time:</p>
+      <div class="consent-grid">
+        <div class="consent-card">
+          <div class="consent-icon">&#128247;</div>
+          <h4>Revoke Photo Consent</h4>
+          <div class="path">Settings &gt; Privacy &gt; Photo Submission</div>
+          <p>Revoking this consent disables the photo submission feature. Other app features remain accessible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3C. Privacy Labels -->
+    <section class="section" id="privacy-labels">
+      <div class="section-header">
+        <div class="section-icon icon-blue">&#127991;</div>
+        <h2>3C. App Store Privacy Labels</h2>
+        <span class="new-tag">NEW</span>
+      </div>
+
+      <div class="callout callout-new">
+        <div class="callout-icon">&#9733;</div>
+        <div class="callout-text">This section was added in April 2026 to reflect the updated Privacy Nutrition Labels declared in the Apple App Store for Sommie.</div>
+      </div>
+
+      <p>In compliance with Apple App Store guidelines (5.1.1(i) and 5.1.2(i)), the following Privacy Nutrition Labels are declared for Sommie:</p>
+
+      <div class="label-preview">
+        <div class="label-preview-header">Sommie — App Store Privacy Label (April 2026)</div>
+        <div class="label-section">
+          <div class="label-section-title">Data Linked to You</div>
+          <div class="label-items">
+            <span class="label-item">Contact Info</span>
+            <span class="label-item">Identifiers</span>
+            <span class="label-item">User Content (Messages)</span>
+            <span class="label-item new">&#9733; Audio Data (Voice)</span>
+            <span class="label-item new">&#9733; Photos or Videos</span>
+            <span class="label-item">Search History</span>
+            <span class="label-item">Usage Data</span>
+            <span class="label-item">Location (Approximate)</span>
+          </div>
+        </div>
+        <div class="label-section">
+          <div class="label-section-title">Data Not Linked to You</div>
+          <div class="label-items">
+            <span class="label-item">Diagnostics (Crash &amp; Performance)</span>
+          </div>
+        </div>
+        <div class="label-section">
+          <div class="label-section-title">Data Not Used for Tracking</div>
+          <div class="label-items">
+            <span class="label-item no-track">&#10003; Sommie does not track users for advertising purposes</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Apple Category</th>
+              <th>Data Type</th>
+              <th>Linked to User</th>
+              <th>Purpose</th>
+              <th>Tracking</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="td-label">Contact Info</td><td>Name, Email, Phone</td><td class="tag-yes">Yes</td><td>App Functionality</td><td class="tag-no">No</td></tr>
+            <tr><td class="td-label">Identifiers</td><td>User ID</td><td class="tag-yes">Yes</td><td>App Functionality</td><td class="tag-no">No</td></tr>
+            <tr><td class="td-label">User Content</td><td>Other User Content (sommelier messages)</td><td class="tag-yes">Yes</td><td>App Functionality</td><td class="tag-no">No</td></tr>
+            <tr>
+              <td class="td-label">User Content</td>
+              <td>Audio Data (voice) <span class="tag-new">NEW</span></td>
+              <td class="tag-yes">Yes</td>
+              <td>App Functionality</td>
+              <td class="tag-no">No</td>
+            </tr>
+            <tr>
+              <td class="td-label">User Content</td>
+              <td>Photos or Videos <span class="tag-new">NEW</span></td>
+              <td class="tag-yes">Yes</td>
+              <td>App Functionality</td>
+              <td class="tag-no">No</td>
+            </tr>
+            <tr><td class="td-label">Search History</td><td>Search History</td><td class="tag-yes">Yes</td><td>App Functionality, Personalization</td><td class="tag-no">No</td></tr>
+            <tr><td class="td-label">Usage Data</td><td>Product Interaction, Preferences</td><td class="tag-yes">Yes</td><td>App Functionality, Analytics</td><td class="tag-no">No</td></tr>
+            <tr><td class="td-label">Location</td><td>Coarse Location</td><td class="tag-yes">Yes</td><td>App Functionality</td><td class="tag-no">No</td></tr>
+            <tr><td class="td-label">Diagnostics</td><td>Crash Data, Performance Data</td><td class="tag-no">No</td><td>App Functionality</td><td class="tag-no">No</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Sharing -->
+    <section class="section" id="sharing">
+      <div class="section-header">
+        <div class="section-icon icon-blue">&#128257;</div>
+        <h2>4. Data Sharing</h2>
+      </div>
+      <p>iTrois does <strong>not sell</strong> users' personal data. Data sharing occurs exclusively in the following situations:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Recipient</th><th>Data Shared</th><th>NOT Shared</th><th>Legal Basis</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-label">AI Service<br/>(AWS Bedrock / Claude Sonnet)</td>
+              <td>Text messages, sensory preferences, query context, transcribed voice text, OCR-extracted photo text</td>
+              <td><strong style="color:#FCA5A5;">Original audio files, original photos/images</strong></td>
+              <td>Prior user consent (Section 3)</td>
+            </tr>
+            <tr>
+              <td class="td-label">E-commerce &amp; Wine Tourism Partners</td>
+              <td>Data necessary for the requested integration</td>
+              <td>Voice data, photos, sensitive data</td>
+              <td>Express and specific user consent</td>
+            </tr>
+            <tr>
+              <td class="td-label">Public Authorities</td>
+              <td>Data required by law or court order</td>
+              <td>—</td>
+              <td>Legal obligation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout callout-info">
+        <div class="callout-icon">&#8505;</div>
+        <div class="callout-text">Under no circumstances is data shared with third parties for advertising or marketing purposes without explicit user consent.</div>
+      </div>
+    </section>
+
+    <!-- 5. User Rights -->
+    <section class="section" id="user-rights">
+      <div class="section-header">
+        <div class="section-icon icon-green">&#128736;</div>
+        <h2>5. User Rights</h2>
+      </div>
+      <p>In accordance with the LGPD (Law 13.709/2018) and GDPR, you have the following rights regarding your personal data. To exercise any of these rights, contact us at <a href="mailto:privacidade@itrois.tech">privacidade@itrois.tech</a>.</p>
+      <div class="rights-grid">
+        <div class="right-card">
+          <h4>&#128269; Access</h4>
+          <p>Request confirmation and access to your processed data, including transcribed voice text and OCR-extracted text.</p>
+        </div>
+        <div class="right-card">
+          <h4>&#9998; Correction</h4>
+          <p>Request correction of incomplete, inaccurate, or outdated data.</p>
+        </div>
+        <div class="right-card">
+          <h4>&#128465; Deletion</h4>
+          <p>Request deletion of data processed based on consent, including text generated from voice and photos.</p>
+        </div>
+        <div class="right-card">
+          <h4>&#128683; Consent Revocation</h4>
+          <p>Revoke consent for AI use, voice input, or photo submission independently at any time.</p>
+        </div>
+        <div class="right-card">
+          <h4>&#128228; Portability</h4>
+          <p>Request portability of your data to another service provider in a structured format.</p>
+        </div>
+        <div class="right-card">
+          <h4>&#128221; Information</h4>
+          <p>Obtain information about entities with whom we share your data.</p>
+        </div>
+      </div>
+
+      <h3>Managing Consents</h3>
+      <p>Each consent can be managed independently in the app's privacy settings:</p>
+      <div class="consent-grid">
+        <div class="consent-card">
+          <div class="consent-icon">&#129302;</div>
+          <h4>AI Features</h4>
+          <div class="path">Settings &gt; Privacy &gt; Artificial Intelligence Use</div>
+          <p>Disables the virtual sommelier. Other features remain accessible.</p>
+        </div>
+        <div class="consent-card">
+          <div class="consent-icon">&#127908;</div>
+          <h4>Voice Input</h4>
+          <div class="path">Settings &gt; Privacy &gt; Voice Input</div>
+          <p>Disables voice input. Text input remains available.</p>
+        </div>
+        <div class="consent-card">
+          <div class="consent-icon">&#128247;</div>
+          <h4>Photo Submission</h4>
+          <div class="path">Settings &gt; Privacy &gt; Photo Submission</div>
+          <p>Disables photo feature. Other features remain accessible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Security -->
+    <section class="section" id="security">
+      <div class="section-header">
+        <div class="section-icon icon-green">&#128274;</div>
+        <h2>6. Security</h2>
+      </div>
+      <p>We adopt technical and administrative measures to protect your data in compliance with LGPD (Law 13.709/2018) and GDPR. Access to the AI service is performed through the Amazon Bedrock platform, which holds <strong>ISO 27001</strong> and <strong>SOC 2 Type II</strong> security certifications, ensuring data protection during processing.</p>
+      <div class="callout callout-success">
+        <div class="callout-icon">&#128274;</div>
+        <div class="callout-text"><strong>Voice and photo data</strong> are processed in a secure environment and <strong>discarded immediately</strong> after the corresponding text is generated. No persistent storage of original audio or image files occurs at any point in the processing pipeline.</div>
+      </div>
+    </section>
+
+    <!-- 7. Retention -->
+    <section class="section" id="retention">
+      <div class="section-header">
+        <div class="section-icon icon-blue">&#128336;</div>
+        <h2>7. Data Retention</h2>
+      </div>
+      <p>We retain data only as long as necessary for service provision or as required by applicable law.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Data Type</th><th>Retention Period</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="td-label">AWS Bedrock input/output</td><td>Not stored after processing</td><td>Each query processed in real time and discarded by AWS</td></tr>
+            <tr>
+              <td class="td-label">Original audio (voice) <span class="tag-new">NEW</span></td>
+              <td><strong style="color:#4ADE80;">Discarded immediately</strong></td>
+              <td>Deleted after speech-to-text conversion; no storage at any point</td>
+            </tr>
+            <tr>
+              <td class="td-label">Original photos/images <span class="tag-new">NEW</span></td>
+              <td><strong style="color:#4ADE80;">Discarded immediately</strong></td>
+              <td>Deleted after OCR processing; no storage at any point</td>
+            </tr>
+            <tr>
+              <td class="td-label">Transcribed/OCR text <span class="tag-new">NEW</span></td>
+              <td>Active session only</td>
+              <td>Discarded at session end, unless user opts to save query history</td>
+            </tr>
+            <tr><td class="td-label">Profile &amp; preferences</td><td>While account is active</td><td>Or until deletion request is received</td></tr>
+            <tr><td class="td-label">Registration data</td><td>Minimum legal period</td><td>After account closure, as required by applicable law</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 8. Cookies -->
+    <section class="section" id="cookies">
+      <div class="section-header">
+        <div class="section-icon icon-orange">&#127850;</div>
+        <h2>8. Cookies</h2>
+      </div>
+      <p>We use cookies and similar technologies to enhance navigation and the app experience, maintain session state, and analyze usage patterns. You can manage cookie preferences in your device settings. We do not use cookies for cross-site tracking or advertising purposes.</p>
+    </section>
+
+    <!-- 9. Minors -->
+    <section class="section" id="minors">
+      <div class="section-header">
+        <div class="section-icon icon-red">&#128286;</div>
+        <h2>9. Minors</h2>
+      </div>
+      <p>Sommie is intended for users <strong>18 years of age or older</strong>, consistent with the legal drinking age in Brazil and most jurisdictions. Minors may only use Sommie under the supervision and with the consent of a legal guardian, who must accept these terms on behalf of the minor. We do not knowingly collect personal data from minors without parental consent.</p>
+    </section>
+
+    <!-- 10. Consent -->
+    <section class="section" id="consent">
+      <div class="section-header">
+        <div class="section-icon icon-purple">&#128203;</div>
+        <h2>10. Consent for AI Use</h2>
+      </div>
+      <p>Use of Sommie's artificial intelligence features (virtual sommelier, personalized recommendations, and food pairings) requires your <strong>explicit consent</strong> to send data to the third-party AI service (Claude Sonnet via AWS Bedrock). This consent is requested upon first access to AI features.</p>
+      <p>Use of the <strong>voice input</strong> and <strong>photo submission</strong> features also requires <strong>specific and separate consent</strong>, requested upon first use of each feature. Each consent can be managed independently in the app's privacy settings.</p>
+      <div class="callout callout-info">
+        <div class="callout-icon">&#8505;</div>
+        <div class="callout-text">Revocation of any consent does not affect the validity of processing carried out prior to revocation. After revoking consent for AI use, the virtual sommelier features will be unavailable, but other app features will remain accessible.</div>
+      </div>
+    </section>
+
+    <!-- 11. Changes -->
+    <section class="section" id="changes">
+      <div class="section-header">
+        <div class="section-icon icon-green">&#128260;</div>
+        <h2>11. Changes to This Policy</h2>
+      </div>
+      <p>This Privacy Policy may be updated periodically to reflect changes in our practices, legal requirements, or new features. Relevant changes will be communicated via in-app notification or email with at least <strong>15 days' advance notice</strong>. Continued use of Sommie after notification of changes implies acceptance of the updated policy.</p>
+      <p>The current version of this policy is always available at <a href="https://sommie.io/Politica-de-privacidade-US/">sommie.io/Politica-de-privacidade-US/</a>.</p>
+    </section>
+
+    <!-- 12. Contact -->
+    <section class="section" id="contact">
+      <div class="section-header">
+        <div class="section-icon icon-purple">&#128231;</div>
+        <h2>12. Contact &amp; Data Protection Officer</h2>
+      </div>
+      <p>For any questions, requests to exercise your rights, or privacy concerns, please contact us:</p>
+      <div class="contact-box">
+        <h3>iTrois Tecnologia e Inovação</h3>
+        <div class="contact-row">
+          <span class="contact-label">Privacy:</span>
+          <a href="mailto:privacidade@itrois.tech">privacidade@itrois.tech</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">DPO:</span>
+          <span>Camilo Sales</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Address:</span>
+          <span>Rua Luiza Grinalda, 665 / Loja A, Sala 02 – Centro, Vila Velha, ES, Brazil</span>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">Website:</span>
+          <a href="https://sommie.io">sommie.io</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+    <p style="font-size:.82rem;color:var(--muted);text-align:center;">
+      Last updated: April 2026 &nbsp;|&nbsp; Version 2.0 &nbsp;|&nbsp;
+      <a href="https://sommie.io/Politica-de-Privacidade/">Ver em Português</a>
+    </p>
+
+  </main>
+</div>
+
+<!-- ── Footer ──────────────────────────────────────────────────────────────── -->
+<footer>
+  <div>
+    &copy; 2026 iTrois Tecnologia e Inovação. All rights reserved.
+  </div>
+  <div style="display:flex;gap:1.5rem;">
+    <a href="https://sommie.io">Home</a>
+    <a href="https://sommie.io/Politica-de-Privacidade/">Política (PT)</a>
+    <a href="mailto:privacidade@itrois.tech">privacidade@itrois.tech</a>
+  </div>
+</footer>
+
+<script>
+  // ── Sidebar toggle (mobile) ────────────────────────────────────────────────
+  function toggleSidebar() {
+    document.getElementById('sidebar').classList.toggle('open');
+  }
+  document.addEventListener('click', function(e) {
+    const sb = document.getElementById('sidebar');
+    const hb = document.getElementById('hamburger');
+    if (sb.classList.contains('open') && !sb.contains(e.target) && !hb.contains(e.target)) {
+      sb.classList.remove('open');
+    }
+  });
+
+  // ── Active sidebar link on scroll ─────────────────────────────────────────
+  const sections = document.querySelectorAll('.section');
+  const navLinks = document.querySelectorAll('#toc a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+        });
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>

@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+   <!-- Google Tag Manager (lazy: 1st interaction or 2s) -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];var loaded=false;function go(){if(loaded)return;loaded=true;w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);}['scroll','mousemove','touchstart','keydown','click'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true,capture:true})});setTimeout(go,2000);})(window,document,'script','dataLayer','GTM-N3ZGN45C');</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOMMIE – Sommelier Virtuel</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="../img/favicon.ico" type="image/x-icon">
+
+    <!-- GTM/Facebook são lazy-loaded após interação ou 4s — sem preconnect inicial -->
+
+    <!-- Preload LCP element: hero background image (highest priority) -->
+    <link rel="preload" as="image" href="../img/topo-2.webp" type="image/webp" fetchpriority="high">
+
+    <!-- Tailwind CSS – locally built, only used classes (17KB vs 124KB CDN) -->
+    <style id="tw-inline">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.visible{visibility:visible}.collapse{visibility:collapse}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.left-0{left:0}.right-0{right:0}.top-0{top:0}.top-1\/2{top:50%}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-10{margin-bottom:2.5rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mr-2{margin-right:.5rem}.mr-3{margin-right:.75rem}.mr-4{margin-right:1rem}.mt-1{margin-top:.25rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-1{height:.25rem}.h-10{height:2.5rem}.h-16{height:4rem}.h-2\.5{height:.625rem}.h-20{height:5rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-7{height:1.75rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.w-10{width:2.5rem}.w-16{width:4rem}.w-2\.5{width:.625rem}.w-20{width:5rem}.w-36{width:9rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-64{width:16rem}.w-7{width:1.75rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.flex-shrink{flex-shrink:1}.flex-shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.origin-top{transform-origin:top}.-translate-x-5{--tw-translate-x:-1.25rem}.-translate-x-5,.-translate-y-1{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-1{--tw-translate-y:-0.25rem}.-translate-y-1\/2{--tw-translate-y:-50%}.-translate-y-1\/2,.-translate-y-2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-translate-y-2{--tw-translate-y:-0.5rem}.translate-x-5{--tw-translate-x:1.25rem}.translate-x-5,.translate-x-full{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-x-full{--tw-translate-x:100%}.scale-150{--tw-scale-x:1.5;--tw-scale-y:1.5}.scale-150,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.resize{resize:both}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-2>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(.5rem*var(--tw-space-x-reverse));margin-left:calc(.5rem*(1 - var(--tw-space-x-reverse)))}.space-x-6>:not([hidden])~:not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem*var(--tw-space-x-reverse));margin-left:calc(1.5rem*(1 - var(--tw-space-x-reverse)))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.self-end{align-self:flex-end}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.scroll-smooth{scroll-behavior:smooth}.break-all{word-break:break-all}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-t{border-top-width:1px}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235/var(--tw-border-opacity,1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219/var(--tw-border-opacity,1))}.border-purple-100{--tw-border-opacity:1;border-color:rgb(243 232 255/var(--tw-border-opacity,1))}.border-purple-500{--tw-border-opacity:1;border-color:rgb(168 85 247/var(--tw-border-opacity,1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255/var(--tw-border-opacity,1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246/var(--tw-bg-opacity,1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251/var(--tw-bg-opacity,1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74/var(--tw-bg-opacity,1))}.bg-purple-100{--tw-bg-opacity:1;background-color:rgb(243 232 255/var(--tw-bg-opacity,1))}.bg-purple-300{--tw-bg-opacity:1;background-color:rgb(216 180 254/var(--tw-bg-opacity,1))}.bg-purple-600{--tw-bg-opacity:1;background-color:rgb(147 51 234/var(--tw-bg-opacity,1))}.bg-purple-700{--tw-bg-opacity:1;background-color:rgb(126 34 206/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.object-cover{-o-object-fit:cover;object-fit:cover}.object-top{-o-object-position:top;object-position:top}.p-2{padding:.5rem}.p-6{padding:1.5rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-4{padding-bottom:1rem}.pt-6{padding-top:1.5rem}.text-center{text-align:center}.font-sans{font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219/var(--tw-text-opacity,1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity,1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81/var(--tw-text-opacity,1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55/var(--tw-text-opacity,1))}.text-green-500{--tw-text-opacity:1;color:rgb(34 197 94/var(--tw-text-opacity,1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234/var(--tw-text-opacity,1))}.text-purple-700{--tw-text-opacity:1;color:rgb(126 34 206/var(--tw-text-opacity,1))}.text-purple-800{--tw-text-opacity:1;color:rgb(107 33 168/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color)}.shadow-lg,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color),0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.blur{--tw-blur:blur(8px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246/var(--tw-bg-opacity,1))}.hover\:bg-purple-100:hover{--tw-bg-opacity:1;background-color:rgb(243 232 255/var(--tw-bg-opacity,1))}.hover\:bg-purple-200:hover{--tw-bg-opacity:1;background-color:rgb(233 213 255/var(--tw-bg-opacity,1))}.hover\:bg-purple-700:hover{--tw-bg-opacity:1;background-color:rgb(126 34 206/var(--tw-bg-opacity,1))}.hover\:bg-purple-800:hover{--tw-bg-opacity:1;background-color:rgb(107 33 168/var(--tw-bg-opacity,1))}.hover\:bg-purple-900:hover{--tw-bg-opacity:1;background-color:rgb(88 28 135/var(--tw-bg-opacity,1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.hover\:text-blue-600:hover{--tw-text-opacity:1;color:rgb(37 99 235/var(--tw-text-opacity,1))}.hover\:text-purple-800:hover{--tw-text-opacity:1;color:rgb(107 33 168/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:border-purple-500:focus{--tw-border-opacity:1;border-color:rgb(168 85 247/var(--tw-border-opacity,1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-purple-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(168 85 247/var(--tw-ring-opacity,1))}@media (min-width:640px){.sm\:mb-6{margin-bottom:1.5rem}.sm\:mb-8{margin-bottom:2rem}.sm\:mr-4{margin-right:1rem}.sm\:h-10{height:2.5rem}.sm\:h-5{height:1.25rem}.sm\:w-10{width:2.5rem}.sm\:w-5{width:1.25rem}.sm\:items-center{align-items:center}.sm\:gap-12{gap:3rem}.sm\:gap-4{gap:1rem}.sm\:space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.sm\:p-8{padding:2rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:h-8{height:2rem}.md\:w-1\/2{width:50%}.md\:w-2\/3{width:66.666667%}.md\:w-48{width:12rem}.md\:w-8{width:2rem}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:py-20{padding-top:5rem;padding-bottom:5rem}.md\:py-32{padding-top:8rem;padding-bottom:8rem}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}.md\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width:1024px){.lg\:mt-0{margin-top:0}.lg\:w-1\/2{width:50%}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:flex-row{flex-direction:row}}</style>
+
+    <!-- AOS + Feather Icons – self-hosted + async: not render-blocking, no CDN latency -->
+    <link rel="preload" href="../css/aos.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="../css/aos.min.css"></noscript>
+    <script defer src="../js/aos.min.js"></script>
+    <script defer src="../js/feather.min.js"></script>
+
+    <!-- Styles  -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            overflow-x: hidden;
+            width: 100%;
+        }
+
+        /* Hero Background */
+        .hero-bg {
+            background-image: url('../img/topo\ 2.png');
+            background-image: image-set(
+                url('../img/topo-2.webp') type('image/webp'),
+                url('../img/topo\ 2.png') type('image/png')
+            );
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* Purple Gradient Section */
+        .purple-section {
+            background: linear-gradient(135deg, #6B46C1 0%, #805AD5 100%);
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-button img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 640px) {
+            body, html {
+                width: 100vw;
+                overflow-x: hidden;
+            }
+
+            .whatsapp-button {
+                bottom: 20px;
+                right: 20px;
+                width: 60px;
+                height: 60px;
+            }
+
+            .hero-bg {
+                padding: 2rem 1rem !important;
+            }
+
+            .btn-store {
+                width: 100% !important;
+            }
+        }
+
+        /* Floating Avatar Widget */
+        .floating-avatar {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 9999;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .floating-avatar .avatar-container {
+            position: relative;
+            width: 70px;
+            height: 70px;
+        }
+
+        .floating-avatar .avatar-slot {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 3px solid #7C3AED;
+            box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+            transition: opacity 0.6s ease, transform 0.3s ease, box-shadow 0.3s ease;
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+        }
+
+        .floating-avatar .avatar-slot.active {
+            opacity: 1;
+        }
+
+        .floating-avatar:hover .avatar-slot.active {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+        }
+
+        .floating-avatar .avatar-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top;
+        }
+
+        .floating-avatar .pulse-ring {
+            position: absolute;
+            top: -4px;
+            left: -4px;
+            width: 78px;
+            height: 78px;
+            border-radius: 50%;
+            border: 2px solid #7C3AED;
+            animation: pulse 2s ease-out infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.6; }
+            100% { transform: scale(1.4); opacity: 0; }
+        }
+
+        .floating-avatar .avatar-label {
+            position: absolute;
+            bottom: 100%;
+            right: 0;
+            margin-bottom: 10px;
+            background-color: #6B46C1;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 500;
+            white-space: nowrap;
+            opacity: 0;
+            transform: translateY(5px);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            pointer-events: none;
+        }
+
+        .floating-avatar .avatar-label::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            right: 20px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: #6B46C1 transparent transparent transparent;
+        }
+
+        .floating-avatar:hover .avatar-label {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 640px) {
+            .floating-avatar {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .floating-avatar .avatar-container,
+            .floating-avatar .avatar-slot {
+                width: 60px;
+                height: 60px;
+            }
+
+            .floating-avatar .pulse-ring {
+                width: 68px;
+                height: 68px;
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased">
+     <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe
+    src="https://www.googletagmanager.com/ns.html?id=GTM-N3ZGN45C"
+    height="0" width="0"
+    style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <!-- ===== HEADER ===== -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <i data-feather="wine" class="text-purple-600 w-7 h-7 md:w-8 md:h-8"></i>
+                <a href="#">
+                    <img src="../img/sommie_logo.webp" width="192" height="38" alt="sommie_logo" class="w-36 md:w-48">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden flex items-center justify-center w-10 h-10 rounded-lg bg-gray-100 hover:bg-purple-200 transition">
+                <i data-feather="menu" class="text-purple-700 w-6 h-6"></i>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-6">
+                <!-- Social Networks -->
+                <div class="flex items-center gap-3">
+                    <a href="https://www.youtube.com/@Sommie-io" target="_blank" class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-200 transition">
+                        <i data-feather="youtube" class="text-purple-600 w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.instagram.com/sommie.io/" target="_blank" class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-200 transition">
+                        <i data-feather="instagram" class="text-purple-600 w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/sommie-io/" target="_blank" class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-200 transition">
+                        <i data-feather="linkedin" class="text-purple-600 w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.facebook.com/sommie.ia" target="_blank" class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-200 transition">
+                        <i data-feather="facebook" class="text-purple-600 w-5 h-5"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@sommie.seu.sommel" target="_blank" class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-200 transition">
+                        <img src="../img/tik-tok.png" class="w-5" alt="tiktok">
+                    </a>
+                </div>
+
+                <!-- Language -->
+                <div class="flex items-center gap-2">
+                    <a href="../index.html" class="text-sm font-medium text-purple-600 hover:text-purple-800">PT</a>
+                    <span class="text-gray-300">|</span>
+                    <a href="../en/index-en.html" class="text-sm font-medium text-purple-600 hover:text-purple-800">EN</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="fixed top-0 right-0 w-64 h-full bg-white shadow-lg transform translate-x-full transition-transform duration-300 z-50 p-6 flex flex-col items-start space-y-6">
+            <!-- Close Button -->
+            <button id="closeMenu" class="self-end mb-4">
+                <i data-feather="x" class="w-7 h-7 text-purple-700"></i>
+            </button>
+
+            <!-- Mobile Social Networks -->
+            <div class="flex flex-col space-y-4">
+                <a href="https://www.youtube.com/@Sommie-io" class="flex items-center gap-3 hover:bg-gray-100 p-2 rounded-lg">
+                    <i data-feather="youtube" class="text-purple-600 w-5 h-5"></i>
+                    <span class="text-gray-800">YouTube</span>
+                </a>
+                <a href="https://www.instagram.com/sommie.io/" class="flex items-center gap-3 hover:bg-gray-100 p-2 rounded-lg">
+                    <i data-feather="instagram" class="text-purple-600 w-5 h-5"></i>
+                    <span class="text-gray-800">Instagram</span>
+                </a>
+                <a href="https://www.linkedin.com/company/sommie-io/" class="flex items-center gap-3 hover:bg-gray-100 p-2 rounded-lg">
+                    <i data-feather="linkedin" class="text-purple-600 w-5 h-5"></i>
+                    <span class="text-gray-800">LinkedIn</span>
+                </a>
+                <a href="https://www.facebook.com/sommie.ia" class="flex items-center gap-3 hover:bg-gray-100 p-2 rounded-lg">
+                    <i data-feather="facebook" class="text-purple-600 w-5 h-5"></i>
+                    <span class="text-gray-800">Facebook</span>
+                </a>
+                <a href="https://www.tiktok.com/@sommie.seu.sommel" class="flex items-center gap-3 hover:bg-gray-100 p-2 rounded-lg">
+                    <img src="../img/tik-tok.png" class="w-5" alt="tiktok">
+                    <span class="text-gray-800">TikTok</span>
+                </a>
+            </div>
+
+            <!-- Language -->
+            <div class="flex items-center gap-2 mt-auto">
+                <a href="../index.html" class="text-sm text-purple-700 font-medium">PT</a>
+                <span class="text-gray-300">|</span>
+                <a href="../en/index-en.html" class="text-sm text-purple-700 font-medium">EN</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero-bg text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center w-full md:w-2/3 lg:w-1/2">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6" data-aos="fade-up">
+                Votre expérience du vin ne sera plus jamais la même.
+            </h1>
+            <p class="text-xl md:text-2xl mb-10" data-aos="fade-up" data-aos-delay="100">
+                Commencez dès maintenant et découvrez Sommie !
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4 mb-8" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://apps.apple.com/us/app/sommie/id6746725231" target="_blank" rel="noopener noreferrer" class="btn-store bg-black text-white px-6 py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-purple-700 transition-colors">
+                    <img src="../img/logotipo-da-apple.png" alt="logo_apple">
+                    App Store
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=io.sommie" target="_blank" rel="noopener noreferrer" class="btn-store bg-green-600 text-white px-6 py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-purple-700 transition-colors">
+                    <img src="../img/icons8-google-play-24.png" alt="google_play">
+                    Google Play
+                </a>
+            </div>
+            <a href="https://web.sommie.io" target="_blank" rel="noopener noreferrer" class="border-2 border-white text-white px-6 py-3 rounded-full font-medium inline-flex items-center justify-center gap-2 hover:bg-white hover:text-purple-800 transition-colors" data-aos="fade-up" data-aos-delay="300">
+                <i data-feather="globe" class="w-5 h-5"></i>
+                Accéder sur le navigateur
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== WHAT IS SOMMIE SECTION ===== -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-purple-800 mb-16" data-aos="fade-up">
+                Qu'est-ce que Sommie ?
+            </h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <img src="../img/banner_sommie.webp"
+     srcset="../img/banner_sommie-640.webp 640w, ../img/banner_sommie-960.webp 960w, ../img/banner_sommie.webp 1280w"
+     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 640px"
+     alt="IA Sommelier" class="rounded-lg shadow-xl" loading="lazy" width="1280" height="720">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <p class="text-lg text-gray-700 mb-6">
+                        Sommie est votre sommelier personnel alimenté par l'intelligence artificielle. Il apprend vos préférences et vous recommande les vins idéaux pour chaque moment — d'un dîner spécial à un toast entre amis.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-700">Des recommandations personnalisées selon votre palais</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-700">Des accords mets et vins parfaits pour chaque bouteille</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-700">Des suggestions d'expériences et d'itinéraires d'œnotourisme</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <span class="text-gray-700">Une intelligence qui apprend en continu pour affiner ses conseils</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW SOMMIE TRANSFORMS SECTION ===== -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-purple-800 mb-16" data-aos="fade-up">
+                Comment Sommie transforme votre expérience du vin
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="star" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Des vins choisis pour vous</h3>
+                    <p class="text-gray-600">Découvrez des bouteilles parfaitement adaptées à vos goûts grâce à des recommandations personnalisées.</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="heart" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Des accords mets et vins intelligents</h3>
+                    <p class="text-gray-600">Des pâtes au barbecue, Sommie vous suggère le vin idéal pour sublimer chaque repas.</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="globe" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Des expériences au-delà du verre</h3>
+                    <p class="text-gray-600">Explorez des itinéraires d'œnotourisme et des expériences viticoles conçus selon vos préférences.</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-purple-100 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="book-open" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Apprendre le vin simplement</h3>
+                    <p class="text-gray-600">Des contenus clairs et accessibles pour les débutants comme pour les passionnés.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MEET THE AGENTS SECTION ===== -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-purple-800 mb-16" data-aos="fade-up">
+                Choisissez le sommelier digital qui vous ressemble
+            </h2>
+            <div class="relative">
+                <!-- Bouton précédent -->
+                <button id="avatarPrev" aria-label="Précédent" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-5 z-10 w-10 h-10 bg-purple-700 hover:bg-purple-900 text-white rounded-full shadow-lg flex items-center justify-center transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <!-- Bouton suivant -->
+                <button id="avatarNext" aria-label="Suivant" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-5 z-10 w-10 h-10 bg-purple-700 hover:bg-purple-900 text-white rounded-full shadow-lg flex items-center justify-center transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </button>
+                <!-- Piste de défilement -->
+                <div id="avatarTrack" class="flex gap-6 overflow-x-auto scroll-smooth pb-4 items-stretch" style="scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none;">
+                    <div class="avatar-card bg-white p-6 rounded-xl shadow-lg flex-shrink-0 flex flex-col" style="scroll-snap-align: start; width: calc(33.333% - 1rem);">
+                        <div class="flex items-start mb-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 mr-4 border-2 border-purple-100">
+                                <img src="../img/miguel.webp" alt="Miguel" loading="lazy" class="w-full h-full object-cover object-top scale-150 origin-top">
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-800">Miguel</h3>
+                                <p class="text-purple-600 text-sm">Spécialiste des vins classiques</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-3">"Spécialiste des vins classiques et des millésimes anciens. Représente la tradition, le savoir et l'expérience."</p>
+                        <p class="text-gray-600 text-sm">Pour ceux qui recherchent des étiquettes rares et l'élégance du vin intemporel.</p>
+                    </div>
+                    <div class="avatar-card bg-white p-6 rounded-xl shadow-lg flex-shrink-0 flex flex-col" style="scroll-snap-align: start; width: calc(33.333% - 1rem);">
+                        <div class="flex items-start mb-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 mr-4 border-2 border-purple-100">
+                                <img src="../img/amelia.webp" alt="Amélie" loading="lazy" class="w-full h-full object-cover object-top scale-150 origin-top -translate-y-1">
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-800">Amélie</h3>
+                                <p class="text-purple-600 text-sm">Connaisseuse des tendances</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-3">"Connaisseuse aussi bien des vins classiques que des tendances modernes. Représente l'innovation et la jeunesse."</p>
+                        <p class="text-gray-600 text-sm">Idéale pour ceux qui souhaitent apprendre et explorer le monde du vin de manière légère et actuelle.</p>
+                    </div>
+                    <div class="avatar-card bg-white p-6 rounded-xl shadow-lg flex-shrink-0 flex flex-col" style="scroll-snap-align: start; width: calc(33.333% - 1rem);">
+                        <div class="flex items-start mb-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 mr-4 border-2 border-purple-100">
+                                <img src="../img/lucia-round.webp" alt="Lucía Herrera" loading="lazy" class="w-full h-full object-cover object-top scale-150 origin-top -translate-y-2">
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-800">Lucía Herrera</h3>
+                                <p class="text-purple-600 text-sm">Spécialiste des accords mets et vins</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-3">"Découvreuse de petits vins et de nouveaux étiquettes. Représente le calme, le savoir et un toucher très humain."</p>
+                        <p class="text-gray-600 text-sm">Recommandée pour ceux qui veulent explorer les vins sud-américains et découvrir des étiquettes émergentes des bodegas de la Route du Vin chilienne.</p>
+                    </div>
+                    <div class="avatar-card bg-white p-6 rounded-xl shadow-lg flex-shrink-0 flex flex-col" style="scroll-snap-align: start; width: calc(33.333% - 1rem);">
+                        <div class="flex items-start mb-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 mr-4 border-2 border-purple-100">
+                                <img src="../img/karin-rounded.webp" alt="Karim Al-Nassir" loading="lazy" class="w-full h-full object-cover object-top scale-150 origin-top">
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-800">Karim Al-Nassir</h3>
+                                <p class="text-purple-600 text-sm">Spécialiste des vins méditerranéens</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-3">"Analytique, charismatique et perfectionniste. Spécialiste des vins minéraux, blancs secs et profils aromatiques complexes."</p>
+                        <p class="text-gray-600 text-sm">Idéal pour ceux qui recherchent précision et vins avec de l'histoire — de la Vallée de la Bekaa à la haute gastronomie.</p>
+                    </div>
+                    <div class="avatar-card bg-white p-6 rounded-xl shadow-lg flex-shrink-0 flex flex-col" style="scroll-snap-align: start; width: calc(33.333% - 1rem);">
+                        <div class="flex items-start mb-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 mr-4 border-2 border-purple-100">
+                                <img src="../img/ama-rounded.webp" alt="Ama Kumasi" loading="lazy" class="w-full h-full object-cover object-top scale-150 origin-top -translate-y-1">
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-800">Ama Kumasi</h3>
+                                <p class="text-purple-600 text-sm">Ambassadrice des vins africains</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-3">"Extravertie avec une énergie contagieuse. Spécialiste des vins de climat chaud et des cépages moins connus."</p>
+                        <p class="text-gray-600 text-sm">Parfaite pour ceux qui veulent explorer de nouveaux territoires viticoles avec légèreté, joie et une vision fraîche du monde du vin.</p>
+                    </div>
+                    <div class="avatar-card bg-white p-6 rounded-xl shadow-lg flex-shrink-0 flex flex-col" style="scroll-snap-align: start; width: calc(33.333% - 1rem);">
+                        <div class="flex items-start mb-4">
+                            <div class="w-16 h-16 rounded-full overflow-hidden flex-shrink-0 mr-4 border-2 border-purple-100">
+                                <img src="../img/li-rounded.webp" alt="Li Wei" loading="lazy" class="w-full h-full object-cover object-top scale-150 origin-top -translate-y-1">
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-purple-800">Li Wei</h3>
+                                <p class="text-purple-600 text-sm">Spécialiste des vins asiatiques</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 text-sm mb-3">"Discipliné, observateur et précis. Unit les techniques européennes aux terroirs désertiques chinois avec équilibre et élégance."</p>
+                        <p class="text-gray-600 text-sm">Pour ceux qui apprécient les vins rouges structurés et souhaitent découvrir la nouvelle frontière viticole de la région de Ningxia, en Chine.</p>
+                    </div>
+                </div>
+                <!-- Indicateurs de pagination -->
+                <div id="avatarDots" class="flex justify-center gap-2 mt-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HIGHLIGHT SECTION ===== -->
+    <section class="purple-section text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                        Trouvez le vin parfait pour chaque occasion.
+                    </h2>
+                    <p class="text-xl mb-8">
+                        Découvrez. Accordez. Savourez. Repensez votre expérience du vin grâce à l'intelligence artificielle.
+                    </p>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="../img/vinho_festa.webp"
+     srcset="../img/vinho_festa-640.webp 640w, ../img/vinho_festa-960.webp 960w, ../img/vinho_festa.webp 1280w"
+     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 640px"
+     alt="Stylized characters" class="rounded-lg shadow-xl" loading="lazy" width="1280" height="698">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="py-12 sm:py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-purple-800 mb-16" data-aos="fade-up">
+                Contact
+            </h2>
+            <div class="flex flex-col lg:flex-row gap-8 sm:gap-12">
+                <!-- Left Column (Information) -->
+                <div class="lg:w-1/2 w-full" data-aos="fade-right">
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6">
+                        Connectez votre idée à l'innovation.<br />
+                        <span class="text-purple-700">La prochaine grande solution peut commencer ici.</span>
+                    </h2>
+
+                    <div class="w-16 h-1 bg-purple-600 mb-6 sm:mb-8"></div>
+
+                    <div class="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
+                        <!-- Phone -->
+                        <div class="flex items-start sm:items-center">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-purple-100 flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0">
+                                <i data-feather="phone" class="text-purple-600 w-4 h-4 sm:w-5 sm:h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-600 text-sm sm:text-base">Téléphone :</p>
+                                <a href="tel:+5527992688664" class="text-purple-700 font-medium hover:underline text-sm sm:text-base break-all">
+                                    +55 (27) 9 9268-8664
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start sm:items-center">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-purple-100 flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0">
+                                <i data-feather="mail" class="text-purple-600 w-4 h-4 sm:w-5 sm:h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-600 text-sm sm:text-base">E-mail :</p>
+                                <a href="mailto:info@sommie.io" class="text-purple-700 font-medium hover:underline text-sm sm:text-base break-all">
+                                    info@sommie.io
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="flex items-start sm:items-center">
+                            <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-purple-100 flex items-center justify-center mr-3 sm:mr-4 flex-shrink-0">
+                                <i data-feather="map-pin" class="text-purple-600 w-4 h-4 sm:w-5 sm:h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-600 text-sm sm:text-base">Adresse :</p>
+                                <p class="text-gray-700 text-sm sm:text-base">
+                                    R. Chafic Murad, 902 / Fonte Hub, Salle 04 - Monte Belo, Vitória - ES, 29053-315, Brésil
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Networks -->
+                    <div class="flex flex-wrap gap-3 sm:gap-4">
+                        <a href="https://www.facebook.com/sommie.ia" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-100 transition-colors">
+                            <i data-feather="facebook" class="text-purple-600"></i>
+                        </a>
+                        <a href="https://www.instagram.com/sommie.io/" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-100 transition-colors">
+                            <i data-feather="instagram" class="text-purple-600"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/sommie-io/" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-100 transition-colors">
+                            <i data-feather="linkedin" class="text-purple-600"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@Sommie-io" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-100 transition-colors">
+                            <i data-feather="youtube" class="text-purple-600"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@sommie.seu.sommel" target="_blank" class="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center hover:bg-purple-100 transition-colors">
+                            <img src="../img/tik-tok.png" alt="tiktok">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column (Form) -->
+                <div class="lg:w-1/2 w-full mt-8 lg:mt-0" data-aos="fade-left">
+                    <div class="bg-white p-6 sm:p-8 rounded-xl shadow-lg">
+                        <h3 class="text-lg sm:text-xl font-bold mb-4 sm:mb-6 text-gray-800">
+                            Envoyez-nous un message
+                        </h3>
+
+                        <form action="https://formspree.io/f/xpwggdoo" method="POST" class="space-y-4">
+                            <!-- Name -->
+                            <div>
+                                <label for="nome" class="block text-gray-700 mb-2">Nom complet</label>
+                                <input type="text" id="nome" name="nome" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none transition" />
+                            </div>
+
+                            <!-- Email -->
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">E-mail</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none transition" />
+                            </div>
+
+                            <!-- Phone -->
+                            <div>
+                                <label for="telefone" class="block text-gray-700 mb-2">Téléphone</label>
+                                <input type="tel" id="telefone" name="telefone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none transition" />
+                            </div>
+
+                            <!-- Subject -->
+                            <div>
+                                <label for="assunto" class="block text-gray-700 mb-2">Sujet</label>
+                                <input type="text" id="assunto" name="assunto" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none transition" />
+                            </div>
+
+                            <!-- Message -->
+                            <div>
+                                <label for="mensagem" class="block text-gray-700 mb-2">Message</label>
+                                <textarea id="mensagem" name="mensagem" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500 outline-none transition"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="bg-purple-700 hover:bg-purple-800 text-white font-medium w-full py-3 rounded-lg transition">
+                                Envoyer le message
+                            </button>
+                        </form>
+
+                        <!-- WhatsApp -->
+                        <div class="mt-8 pt-6 border-t border-gray-200">
+                            <a href="https://wa.me/5527992688664" target="_blank" class="text-purple-700 font-medium px-6 py-3 rounded-full inline-flex items-center w-full justify-center border border-purple-500 hover:bg-purple-100 transition">
+                                <i data-feather="message-circle" class="w-5 h-5 mr-2"></i>
+                                Contactez-nous via WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL CTA SECTION ===== -->
+    <section class="bg-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-purple-800 mb-6" data-aos="fade-up">
+                N'attendez plus pour transformer votre expérience du vin
+            </h2>
+            <a href="https://web.sommie.io" class="relative bg-purple-600 text-white px-8 py-4 rounded-lg text-lg font-medium hover:bg-purple-700 transition-colors inline-block mt-8 mb-10" data-aos="fade-up" data-aos-delay="100">
+                ACCÉDEZ DÈS MAINTENANT
+            </a>
+            <div class="flex flex-col md:flex-row justify-center gap-4 mb-8" data-aos="fade-up" data-aos-delay="200">
+                <a href="https://apps.apple.com/us/app/sommie/id6746725231" target="_blank" rel="noopener noreferrer" class="btn-store bg-black text-white px-8 py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-purple-700 transition-colors">
+                    <img src="../img/logotipo-da-apple.png" alt="logo_apple">
+                    App Store
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=io.sommie" target="_blank" rel="noopener noreferrer" class="btn-store bg-green-600 text-white px-8 py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-purple-700 transition-colors">
+                    <img src="../img/icons8-google-play-24.png" alt="google_play">
+                    Google Play
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-gray-100 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-600">© 2023 Sommie – Tous droits réservés</p>
+            <p class="text-gray-600">iTrois Tech</p>
+            <a class="hover:text-blue-600" href="../Politique-de-Confidentialite/index.html" target="_blank">Politique de Confidentialité</a>
+        </div>
+    </footer>
+
+    <!-- ===== Floating Avatar Widget ===== -->
+    <a href="https://web.sommie.io/" class="floating-avatar" target="_blank" rel="noopener noreferrer">
+        <div class="avatar-container">
+            <div class="pulse-ring"></div>
+            <div class="avatar-slot active">
+                <img src="../img/miguel.webp" alt="Miguel" class="avatar-img" width="70" height="70" style="transform: scale(1.5); transform-origin: top;">
+            </div>
+            <div class="avatar-slot">
+                <img src="../img/amelia.webp" alt="Amélie" class="avatar-img" loading="lazy" width="70" height="70" style="transform: scale(1.5) translateY(-4px); transform-origin: top;">
+            </div>
+            <div class="avatar-slot">
+                <img src="../img/lucia-round.webp" alt="Lucía" class="avatar-img" loading="lazy" width="70" height="70" style="transform: scale(1.5) translateY(-8px); transform-origin: top;">
+            </div>
+            <div class="avatar-slot">
+                <img src="../img/karin-rounded.webp" alt="Karim" class="avatar-img" loading="lazy" width="70" height="70" style="transform: scale(1.5); transform-origin: top;">
+            </div>
+            <div class="avatar-slot">
+                <img src="../img/ama-rounded.webp" alt="Ama" class="avatar-img" loading="lazy" width="70" height="70" style="transform: scale(1.5) translateY(-4px); transform-origin: top;">
+            </div>
+            <div class="avatar-slot">
+                <img src="../img/li-rounded.webp" alt="Li Wei" class="avatar-img" loading="lazy" width="70" height="70" style="transform: scale(1.5) translateY(-4px); transform-origin: top;">
+            </div>
+        </div>
+        <span class="avatar-label" id="floatingAvatarLabel">Discutez avec Miguel</span>
+    </a>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // Initialize Feather Icons
+        feather.replace();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+        const closeMenu = document.getElementById("closeMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.remove("translate-x-full");
+        });
+
+        closeMenu.addEventListener("click", () => {
+            mobileMenu.classList.add("translate-x-full");
+        });
+
+        // Close menu when clicking on a link
+        const mobileLinks = mobileMenu.querySelectorAll("a");
+        mobileLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("translate-x-full");
+            });
+        });
+
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Avatar carousel
+        (function () {
+            const track = document.getElementById('avatarTrack');
+            const prevBtn = document.getElementById('avatarPrev');
+            const nextBtn = document.getElementById('avatarNext');
+            const dotsContainer = document.getElementById('avatarDots');
+
+            function getVisibleCount() {
+                if (window.innerWidth >= 1024) return 3;
+                if (window.innerWidth >= 768) return 2;
+                return 1;
+            }
+
+            function updateCardWidths() {
+                const visible = getVisibleCount();
+                const gap = 24;
+                const totalGap = gap * (visible - 1);
+                track.querySelectorAll('.avatar-card').forEach(card => {
+                    card.style.width = `calc((100% - ${totalGap}px) / ${visible})`;
+                });
+            }
+
+            function buildDots() {
+                dotsContainer.innerHTML = '';
+                const cards = track.querySelectorAll('.avatar-card');
+                const visible = getVisibleCount();
+                const total = Math.ceil(cards.length / visible);
+                for (let i = 0; i < total; i++) {
+                    const dot = document.createElement('button');
+                    dot.className = 'w-2.5 h-2.5 rounded-full bg-purple-300 transition-colors';
+                    dot.addEventListener('click', () => scrollToPage(i));
+                    dotsContainer.appendChild(dot);
+                }
+                updateDots();
+            }
+
+            function getCurrentPage() {
+                const card = track.querySelector('.avatar-card');
+                if (!card) return 0;
+                const cardWidth = card.offsetWidth + 24;
+                return Math.round(track.scrollLeft / (cardWidth * getVisibleCount()));
+            }
+
+            function updateButtons() {
+                const atStart = track.scrollLeft <= 0;
+                const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+                prevBtn.style.display = atStart ? 'none' : 'flex';
+                nextBtn.style.display = atEnd ? 'none' : 'flex';
+            }
+
+            function updateDots() {
+                const dots = dotsContainer.querySelectorAll('button');
+                const current = getCurrentPage();
+                dots.forEach((d, i) => {
+                    d.classList.toggle('bg-purple-700', i === current);
+                    d.classList.toggle('bg-purple-300', i !== current);
+                });
+                updateButtons();
+            }
+
+            function scrollToPage(page) {
+                const card = track.querySelector('.avatar-card');
+                if (!card) return;
+                const cardWidth = card.offsetWidth + 24;
+                track.scrollTo({ left: page * cardWidth * getVisibleCount(), behavior: 'smooth' });
+            }
+
+            prevBtn.addEventListener('click', () => {
+                const card = track.querySelector('.avatar-card');
+                const cardWidth = card.offsetWidth + 24;
+                track.scrollBy({ left: -cardWidth * getVisibleCount(), behavior: 'smooth' });
+            });
+
+            nextBtn.addEventListener('click', () => {
+                const card = track.querySelector('.avatar-card');
+                const cardWidth = card.offsetWidth + 24;
+                track.scrollBy({ left: cardWidth * getVisibleCount(), behavior: 'smooth' });
+            });
+
+            track.addEventListener('scroll', updateDots);
+            window.addEventListener('resize', () => { updateCardWidths(); buildDots(); });
+
+            updateCardWidths();
+            buildDots();
+            updateButtons();
+
+            // Hide scrollbar via CSS
+            const style = document.createElement('style');
+            style.textContent = '#avatarTrack::-webkit-scrollbar { display: none; }';
+            document.head.appendChild(style);
+        })();
+
+        // Floating Avatar Rotation
+        (function () {
+            const avatars = [
+                { name: 'Miguel' },
+                { name: 'Amélie' },
+                { name: 'Lucía' },
+                { name: 'Karim' },
+                { name: 'Ama' },
+                { name: 'Li Wei' }
+            ];
+            const imgs = document.querySelectorAll('.floating-avatar .avatar-slot');
+            const label = document.getElementById('floatingAvatarLabel');
+            let current = 0;
+
+            setInterval(function () {
+                imgs[current].classList.remove('active');
+                current = (current + 1) % avatars.length;
+                imgs[current].classList.add('active');
+                label.textContent = 'Discutez avec ' + avatars[current].name;
+            }, 3000);
+        })();
+    }); // end DOMContentLoaded
+    </script>
+</body>
+
+</html>

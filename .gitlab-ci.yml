@@ -1,0 +1,48 @@
+stages:
+  - build
+  - deploy
+
+build_tailwind:
+  stage: build
+  image: node:20-alpine
+  script:
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - css/tailwind.min.css
+    expire_in: 1 hour
+  only:
+    - main
+
+deploy_production:
+  stage: deploy
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache lftp
+  script:
+    - lftp -u "$FTP_USERNAME","$FTP_PASSWORD" "$FTP_HOST" -e "
+        set ftp:ssl-allow no;
+        set ftp:passive-mode yes;
+        set net:timeout 30;
+        set net:max-retries 3;
+        set net:reconnect-interval-base 5;
+        mirror --reverse --delete --verbose --no-perms --parallel=4
+          --exclude-glob .git
+          --exclude-glob .gitlab-ci.yml
+          --exclude-glob .DS_Store
+          --exclude-glob README.md
+          --exclude-glob *.old
+          --exclude-glob .claude
+          --exclude-glob node_modules
+          --exclude-glob css/input.css
+          --exclude-glob package.json
+          --exclude-glob package-lock.json
+          --exclude-glob tailwind.config.js
+          . /public_html;
+        bye"
+  only:
+    - main
+  environment:
+    name: production
+    url: https://sommie.io

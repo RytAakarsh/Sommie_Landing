@@ -1,0 +1,290 @@
+!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Language" content="en">
+    <title>Sommie</title>
+    
+    <!-- Meta description (aparece nos resultados de busca) -->
+    <meta name="description" content="Descubra. Harmonize. Aproveite. Repense sua experiência com vinho através da IA.">
+    
+    <!-- Metadados para Open Graph (compartilhamento em redes sociais) -->
+    <meta property="og:title" content="Seu sommelier pessoal, à qualquer hora, em qualquer lugar">
+    <meta property="og:description" content="Descubra. Harmonize. Aproveite. Repense sua experiência com vinho através da IA.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sommie.io">
+    <meta property="og:image" content="https://sommie.io/images/sommie-social.webp">
+    <meta property="og:image:width" content="630">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Sommie">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="sommie.io">
+    <meta property="twitter:url" content="https://sommie.io">
+    <meta name="twitter:title" content="Sommie - Seu sommelier pessoal, à qualquer hora, em qualquer lugar">
+    <meta name="twitter:description" content="Descubra. Harmonize. Aproveite. Repense sua experiência com vinho através da IA.">
+    <meta name="twitter:image" content="https://sommie.io/images/sommie-social.webp">
+
+    <!-- Favicon e ícones para vários dispositivos -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .hero-image {
+            background: linear-gradient(135deg, #7f498b 0%, #b38fbd 100%);
+            height: 50vh;
+            max-height: 500px;
+            min-height: 350px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            position: relative;
+        }
+        
+         .hero-avatar {
+            width: fit-content;
+            height: fit-content;
+            #box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            object-fit: cover;
+           
+            position: relative;
+            bottom: 0;
+        }
+        
+        .avatar-ml {
+            margin: 0 40px 0;
+        }
+        
+        .avatar-fm {
+            margin: 0 40px 0;
+        }
+        
+        .avatar {
+            transition: transform 0.3s ease;
+        }
+        
+        .avatar:hover {
+            transform: scale(1.05);
+        }
+        
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0) 100%);
+        }
+        
+        .download-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -10px rgba(0,0,0,0.2);
+        }
+        
+        /* Estilo para o seletor de idiomas */
+        .language-selector {
+            width: 60px;
+            padding-right: 8px;
+        }
+        .language-selector option {
+            padding: 4px;
+        }
+        .flag-icon {
+            font-size: 1.2em;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Header -->
+    <div class="container mx-auto px-4">
+        <header class="py-8 relative">
+            <div class="absolute top-4 right-4">
+                <div class="relative">
+                    <select id="languageSelector" onchange="setLanguage(this.value)" class="language-selector appearance-none bg-white border border-gray-300 rounded-full pl-3 pr-8 py-1 text-sm focus:outline-none focus:ring-1 focus:ring-[#7d4a898a]">
+                        <option value="pt">🇧🇷 pt</option>
+                        <option value="en">🇺🇸 en</option>
+                    </select>
+                </div>
+            </div>
+            <div class="my-16 w-full"></div>
+            <div class="text-center">
+                <img src="./images/sommie.png" alt="sommie" class="h-30 md:h-30 lg:h-30 mx-auto">
+                <p class="mt-2 text-sm md:text-base text-gray-700 font-light lang-en">Your personal sommelier, anytime, anywhere</p>
+                <p class="mt-2 text-sm md:text-base text-gray-700 font-light lang-pt hidden">Seu sommelier pessoal, à qualquer hora, em qualquer lugar</p>
+            </div>
+        </header>
+        <div class="divider my-16 w-full"></div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="w-full">
+        <div class="hero-image shadow-lg overflow-hidden relative">
+            <div class="absolute inset-0 bg-black bg-opacity-30 flex justify-between px-6 pb-0">
+                <div class="self-end">
+                    <img src="./images/Sommie Masculino.webp" alt="Male avatar" class="hero-avatar avatar avatar-ml hidden md:block">
+                </div>
+                <div class="flex flex-col justify-center items-center text-center px-4 self-center">
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-semibold text-white mb-4 lang-en">Discover. Pair. Enjoy. Rethink your wine experience with AI</h2>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-semibold text-white mb-4 lang-pt hidden">Descubra o vinho perfeito para cada ocasião</h2>
+                    <p class="text-white max-w-lg md:text-lg font-light lang-en">Let our digital sommelier guide you through the world of wines</p>
+                    <p class="text-white max-w-lg md:text-lg font-light lang-pt hidden">Descubra. Harmonize. Aproveite. Repense sua experiência com vinho através da IA</p>
+                </div>
+                <div class="self-end">
+                    <img src="./images/Sommie Feminio.webp" alt="Female avatar" class="hero-avatar avatar avatar-fm hidden md:block">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Avatar Section -->
+    <section class="my-16 text-center avatar-section">
+        <h2 class="text-xl md:text-2xl font-medium mb-6 lang-en">What is Sommie?</h2>
+        <h2 class="text-xl md:text-2xl font-medium mb-6 lang-pt hidden">O que é a Sommie?</h2>
+        <div class="flex justify-center">
+            <div class="avatar bg-white p-2 rounded-full shadow-lg border border-gray-100 w-32 h-32 flex items-center justify-center">
+                <img src="./images/avatar.png" alt="Avatar Sommie" class="rounded-full w-full h-full object-cover">
+            </div>
+        </div>
+        <p class="mt-6 max-w-2xl mx-auto text-gray-700 lang-en">Sommie is a virtual sommelier with artificial intelligence that understands your taste, suggests labels, pairings and takes you on a journey to explore the world of wine through experiences and wine tourism. If you are: - A beginner who wants to start learning about wine without fear; - or an enthusiast looking for personalization and new experiences. … Sommie was made for you.</p>
+        <p class="mt-6 max-w-2xl mx-auto text-gray-700 lang-pt hidden">Sommie é um sommelier virtual com inteligência artificial que entende o seu gosto, sugere rótulos, harmonizações e te leva a explorar o mundo do vinho por meio de experiências e enoturismo.  Se você é: - Iniciante e quer começar a aprender sobre vinhos sem medo;  - ou Entusiasta procurando personalização e novas experiências. … a Sommie foi feita para você..</p>
+    </section>
+   
+    <!-- CTA Section -->
+    <section class="my-20 text-center cta-section">
+        <div class="max-w-lg mx-auto bg-gray-50 rounded-xl p-8 shadow-sm">
+            <h3 class="text-lg md:text-xl font-medium mb-4 lang-pt">Pronto para brilhar no mundo do vinho? Comece agora — experimente a Sommie</h3>
+            <h3 class="text-lg md:text-xl font-medium mb-4 lang-en hidden">Ready to shine in the world of wine? Start now — try Sommie</h3>
+            <p class="mb-8 text-gray-700 font-light lang-pt">Baixe nosso app</p>
+            <p class="mb-8 text-gray-700 font-light lang-en hidden">Download our app</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://api.sommie.io/download" class="download-btn flex-1 flex items-center justify-center gap-2 bg-black hover:bg-gray-800 text-white px-6 py-3 rounded-lg font-medium max-w-xs mx-auto sm:mx-0">
+                    <i class="fab fa-apple text-xl"></i>
+                    <span class="lang-pt">App Store</span>
+                    <span class="lang-en hidden">App Store</span>
+                </a>
+                <a href="https://api.sommie.io/download" class="download-btn flex-1 flex items-center justify-center gap-2 bg-green-700 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-medium max-w-xs mx-auto sm:mx-0">
+                    <i class="fab fa-google-play text-xl"></i>
+                    <span class="lang-pt">Play Store</span>
+                    <span class="lang-en hidden">Play Store</span>
+                </a>
+            </div>
+            
+            <div class="mt-8">
+                <a href="https://web.sommie.io" class="inline-block text-[#7f498b] hover:text-[#6d3e77] font-medium border-b border-transparent hover:border-[#6d3e77] pb-1 transition-all">
+                    <span class="lang-pt">Ou continue na versão web</span>
+                    <span class="lang-en hidden">Or continue on web version</span>
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-24 text-center text-gray-500 text-sm">
+        <div class="divider my-6 w-full mx-auto max-w-xs"></div>
+        <p class="lang-pt">© 2023 sommie - Todos os direitos reservados</p>
+        <p class="lang-en hidden">© 2023 sommie - All rights reserved</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5527992688664" target="_blank" class="fixed bottom-4 right-6 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg flex items-center justify-center transition-all duration-300 group w-14 h-14">
+        <i class="fab fa-whatsapp text-3xl"></i>        
+    </a>
+
+    <script>
+        // Language content
+        const translations = {
+            pt: {
+                title: "sommie",
+                subtitle: "Seu sommelier pessoal, à qualquer hora, em qualquer lugar",
+                heroTitle: "Descubra o vinho perfeito para cada ocasião",
+                heroSubtitle: "Descubra. Harmonize. Aproveite. Repense sua experiência com vinho através da IA",
+                meetTitle: "O que é a Sommie?",
+                sommieDesc: "Sommie é um sommelier virtual com inteligência artificial que entende o seu gosto, sugere rótulos, harmonizações e te leva a explorar o mundo do vinho por meio de experiências e enoturismo.  Se você é: - Iniciante e quer começar a aprender sobre vinhos sem medo;  - ou Entusiasta procurando personalização e novas experiências. … a Sommie foi feita para você..",
+                ctaTitle: "Pronto para brilhar no mundo do vinho? Comece agora — experimente a Sommie",
+                ctaSubtitle: "Baixe nosso app",
+                appStore: "App Store",
+                playStore: "Play Store",
+                webVersion: "Ou continue na versão web",
+                copyright: "© 2023 sommie - Todos os direitos reservados"
+            },
+            en: {
+                title: "sommie",
+                subtitle: "Your personal sommelier, anytime, anywhere",
+                heroTitle: "Discover. Pair. Enjoy. Rethink your wine experience with AI",
+                heroSubtitle: "Let our digital sommelier guide you through the world of wines",
+                meetTitle: "What is Sommie?",
+                sommieDesc: "Sommie is a virtual sommelier with artificial intelligence that understands your taste, suggests labels, pairings and takes you on a journey to explore the world of wine through experiences and wine tourism. If you are: - A beginner who wants to start learning about wine without fear; - or an enthusiast looking for personalization and new experiences. … Sommie was made for you.",
+                ctaTitle: "Ready to shine in the world of wine? Start now — try Sommie",
+                ctaSubtitle: "Download our app",
+                appStore: "App Store",
+                playStore: "Play Store",
+                webVersion: "Or continue on web version",
+                copyright: "© 2023 sommie - All rights reserved"
+            }
+        };
+
+        // Set language function
+        function setLanguage(lang) {
+            if (!['pt', 'en'].includes(lang)) lang = 'pt'; // Default to Portuguese if invalid
+            
+            // Update select value
+            document.getElementById('languageSelector').value = lang;
+            
+            // Toggle language visibility
+            document.querySelectorAll('.lang-pt').forEach(el => {
+                el.classList.toggle('hidden', lang !== 'pt');
+            });
+            document.querySelectorAll('.lang-en').forEach(el => {
+                el.classList.toggle('hidden', lang !== 'en');
+            });
+            
+            // Save preference to localStorage
+            try {
+                localStorage.setItem('preferredLanguage', lang);
+            } catch (e) {
+                console.log('LocalStorage not available');
+            }
+        }
+
+        // Initialize language
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check for saved preference first, default to Portuguese
+            let savedLang;
+            try {
+                savedLang = localStorage.getItem('preferredLanguage');
+            } catch (e) {
+                console.log('LocalStorage not available');
+            }
+            const initialLang = savedLang || 'pt';
+            
+            // Set language
+            document.getElementById('languageSelector').value = initialLang;
+            setLanguage(initialLang);
+        });
+    </script>
+</body>
+</html>
